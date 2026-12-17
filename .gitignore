@@ -1,0 +1,10 @@
+*
+!/.gitignore
+!/bench.py
+!/test_bench.py
+!/README.md
+!/prompt.txt
+!/.github/
+!/.github/workflows/
+!/.github/workflows/test.yml
+!/audit.py
